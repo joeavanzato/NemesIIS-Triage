@@ -17,4 +17,4 @@ Temp and staging folders, including the NetworkService temp folder: output files
 Run it elevated in 64-bit PowerShell:
 ```
 powershell
-.\Invoke-NemesIISHunt.ps1 -Since 2026-12-01 -IocFile .\20261210_IoC_NemesIIS.csv
+.\Invoke-NemesIISHunt.ps1 -Since 2026-12-01
